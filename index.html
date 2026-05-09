@@ -2,101 +2,176 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Telepizza Amstelveen | Verse pizza, snel bezorgd</title>
-  <meta name="description" content="Welkom bij Telepizza Amstelveen: vers bereide pizza's, vriendelijke service en snelle bezorging in Amstelveen." />
-  <style>
-    :root{
-      --red:#d72638;
-      --dark:#121212;
-      --light:#fff8f6;
-      --white:#ffffff;
-      --muted:#5b5b5b;
-      --accent:#ffb703;
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Telepizza Amstelveen | Pizza, Pasta, Grill & Late Night Restaurant</title>
+  <meta name="description" content="Telepizza Amstelveen: premium restaurant voor pizza Amstelveen, pasta Amstelveen, grill specials en eten bestellen Amstelveen. Laat open tot 03:00 met warme late-night vibes." />
+  <meta name="keywords" content="pizza Amstelveen, pasta Amstelveen, restaurant Amstelveen, eten bestellen Amstelveen, late night restaurant Amstelveen" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Telepizza Amstelveen",
+      "image": "logo.png",
+      "servesCuisine": ["Pizza", "Pasta", "Grill", "Cocktails"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Amsterdamseweg 452",
+        "addressLocality": "Amstelveen",
+        "postalCode": "1181 BW",
+        "addressCountry": "NL"
+      },
+      "telephone": "+31-20-6435287",
+      "url": "https://bestellen.telepizza-amstelveen.nl",
+      "openingHours": "Mo-Su 12:00-03:00",
+      "priceRange": "€€"
     }
-    *{box-sizing:border-box}
-    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--light);color:var(--dark);line-height:1.6}
-    .container{max-width:1080px;margin:0 auto;padding:0 20px}
-    header{background:linear-gradient(140deg,var(--red),#a4161a);color:#fff}
-    nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
-    .logo{display:flex;align-items:center;gap:12px;font-weight:700}
-    .logo img{height:44px;width:auto;background:#fff;border-radius:8px;padding:4px}
-    .btn{display:inline-block;background:var(--accent);color:#000;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700}
-    .hero{padding:56px 0 70px}
-    .hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1;margin:0 0 16px}
-    .hero p{max-width:700px;font-size:1.1rem}
-    section{padding:52px 0}
-    h2{font-size:2rem;margin:0 0 20px}
-    .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-    .card{background:var(--white);padding:22px;border-radius:14px;box-shadow:0 10px 24px rgba(0,0,0,.08)}
-    .rating{font-size:1.6rem;font-weight:700;color:var(--red)}
-    .quote{font-style:italic;color:var(--muted)}
-    .contact{background:#1f1f1f;color:#fff;border-radius:16px;padding:28px}
-    footer{padding:24px 0;color:var(--muted);font-size:.95rem}
-  </style>
+  </script>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <nav>
-        <div class="logo">
-          <img src="logo.png" alt="Telepizza Amstelveen logo" />
-          <span>Telepizza Amstelveen</span>
-        </div>
-        <a class="btn" href="https://bestellen.telepizza-amstelveen.nl" target="_blank" rel="noopener">Bestel direct</a>
-      </nav>
-      <div class="hero">
-        <h1>De favoriete pizza van Amstelveen</h1>
-        <p>Welkom bij Telepizza Amstelveen. Wij maken pizza’s vers, bezorgen snel en zorgen dat elke bestelling met aandacht wordt klaargemaakt.</p>
+  <header class="hero" id="top">
+    <nav class="nav container">
+      <a href="#top" class="brand" aria-label="Telepizza Amstelveen home">
+        <img src="logo.png" alt="Logo van Telepizza Amstelveen" />
+        <span>Telepizza <strong>Amstelveen</strong></span>
+      </a>
+      <button class="navToggle" aria-label="Open menu">☰</button>
+      <div class="navLinks">
+        <a href="#waarom">Waarom wij</a>
+        <a href="#menu">Menu</a>
+        <a href="#late-night">Late Night</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="heroOverlay"></div>
+    <div class="heroGlow"></div>
+
+    <div class="container heroContent reveal">
+      <p class="eyebrow">Restaurant Amstelveen • Laat open tot 03:00</p>
+      <h1>Waar Amstelveen samenkomt voor pizza, pasta, grill & late-night vibes.</h1>
+      <p class="lead">Van steenoven-smaak tot cocktails aan tafel. Telepizza Amstelveen is jouw plek voor dine-in, afhalen en eten bestellen in Amstelveen — elke avond met warmte, ritme en karakter.</p>
+      <div class="ctaRow">
+        <a class="btn btnPrimary" href="https://bestellen.telepizza-amstelveen.nl" target="_blank" rel="noopener">Bestellen</a>
+        <a class="btn btnGhost" href="#contact">Reserveren</a>
+        <a class="btn btnGhost" href="#menu">Menu bekijken</a>
+      </div>
+      <div class="heroStats">
+        <span>⭐ 4.3 op Tripadvisor</span>
+        <span>🍕 Vers bereid</span>
+        <span>🌙 Open tot 03:00</span>
       </div>
     </div>
   </header>
 
   <main>
-    <section>
+    <section class="section reveal" id="waarom">
+      <div class="container split">
+        <div>
+          <h2>Waarom Telepizza Amstelveen</h2>
+          <h3>Laat open, warm van sfeer, sterk in smaak.</h3>
+          <p>We combineren de energie van een late-night restaurant met de kwaliteit van een keuken die elke dag vers werkt. Daardoor kiezen gasten ons voor zowel rustige diners als levendige avonden met vrienden.</p>
+          <ul class="checks">
+            <li>Snelle service voor eten bestellen Amstelveen.</li>
+            <li>Veelzijdige kaart: pizza, pasta, grill en cocktails.</li>
+            <li>Gezellige setting voor dine-in én afhalen.</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80" alt="Sfeervolle restaurantavond met warm licht en gasten aan tafel" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="section menuShowcase" id="menu">
       <div class="container">
-        <h2>Waarom klanten ons zo waarderen</h2>
-        <div class="grid">
-          <article class="card">
-            <p class="rating">4.3/5 op Tripadvisor</p>
-            <p>Met tientallen beoordelingen en een sterke gemiddelde score behoren we tot de goed beoordeelde pizzeria’s in Amstelveen.</p>
+        <h2 class="reveal">Onze signature smaken</h2>
+        <div class="cardGrid">
+          <article class="foodCard reveal" id="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1400&q=80" alt="Hete steenoven pizza met gesmolten mozzarella en basilicum" loading="lazy" />
+            <div><h3>Pizza Amstelveen</h3><p>Krokante bodems, rijke toppings en die echte steenoven-beleving.</p></div>
           </article>
-          <article class="card">
-            <p class="rating">5.0/5 op eigen bestelpagina</p>
-            <p>Veel terugkerende klanten noemen vooral de warme levering, smaak en constante kwaliteit.</p>
+          <article class="foodCard reveal" id="pasta">
+            <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?auto=format&fit=crop&w=1400&q=80" alt="Verse romige pasta met kruiden en Parmezaanse kaas" loading="lazy" />
+            <div><h3>Pasta Amstelveen</h3><p>Comfort in een kom: vers, romig, kruidig en perfect gebalanceerd.</p></div>
           </article>
-          <article class="card">
-            <p class="rating">Lokaal geliefd</p>
-            <p>Visit Amstelveen omschrijft ons als een toegankelijke pizzeria waar je kunt eten, afhalen of laten bezorgen.</p>
+          <article class="foodCard reveal" id="grill">
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1400&q=80" alt="Gegrilde vleesgerechten met vuur, kruiden en rookaroma" loading="lazy" />
+            <div><h3>Grill Specials</h3><p>Volle smaken van de grill, met sappige bites en stevige kruiden.</p></div>
+          </article>
+          <article class="foodCard reveal" id="cocktails">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1400&q=80" alt="Kleurrijke cocktails op de bar voor een gezellige avond" loading="lazy" />
+            <div><h3>Cocktails</h3><p>Fris, fruitig en feestelijk. Perfect voor je avond in Amstelveen.</p></div>
           </article>
         </div>
       </div>
     </section>
 
-    <section>
+    <section class="section vibeBanner reveal" id="late-night">
       <div class="container">
-        <h2>Wat gasten zeggen</h2>
-        <div class="grid">
-          <article class="card quote">“Heerlijke pizza en super snel bezorgd!”</article>
-          <article class="card quote">“Lekkerste van Amstelveen … snel en heet.”</article>
-          <article class="card quote">“Go-to spot … fresh food, friendly smiles.”</article>
+        <p class="eyebrow">Video-style sfeerbanner</p>
+        <h2>Late night pizza, cocktails & good vibes in Amstelveen.</h2>
+        <p>Onze keuken blijft doorwerken terwijl de stad vertraagt. Kom langs of bestel door tot in de nacht.</p>
+        <a href="https://bestellen.telepizza-amstelveen.nl" class="btn btnPrimary" target="_blank" rel="noopener">Bestel voor vannacht</a>
+      </div>
+    </section>
+
+    <section class="section reveal" id="reviews">
+      <div class="container">
+        <h2>Reviews & social proof</h2>
+        <div class="reviewGrid">
+          <blockquote>“Heerlijke pizza en super snel bezorgd. Altijd warm binnen.”</blockquote>
+          <blockquote>“Go-to spot in Amstelveen. Friendly team, fresh food.”</blockquote>
+          <blockquote>“Perfect na een avond uit: open laat, goede sfeer en sterke smaak.”</blockquote>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="container contact">
-        <h2>Telepizza Amstelveen</h2>
-        <p>Amsterdamseweg 452, 1181 BW Amstelveen<br/>Tel: 020 643 5287</p>
-        <a class="btn" href="https://bestellen.telepizza-amstelveen.nl" target="_blank" rel="noopener">Online bestellen</a>
+    <section class="section reveal" id="sfeer">
+      <div class="container split reverse">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=80" alt="Gezellige dine-in ervaring met pizza en cocktails op tafel" loading="lazy" />
+        <div>
+          <h2>Sfeer & dine-in ervaring</h2>
+          <p>Telepizza voelt als thuiskomen met een urban twist. Warm licht, open keuken-vibes en een team dat je avond écht afmaakt.</p>
+          <p>Korte krachtige service. Lange gezellige avonden.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contactSection reveal" id="contact">
+      <div class="container contactCard">
+        <div>
+          <h2>Contact & openingstijden</h2>
+          <p><strong>Adres:</strong> Amsterdamseweg 452, 1181 BW Amstelveen</p>
+          <p><strong>Telefoon:</strong> 020 643 5287</p>
+          <p><strong>Openingstijden:</strong> Dagelijks open tot 03:00</p>
+          <p><strong>Reserveren:</strong> Voeg hier je reserveringslink toe als die beschikbaar is.</p>
+        </div>
+        <div class="ctaColumn">
+          <a class="btn btnPrimary" href="https://bestellen.telepizza-amstelveen.nl" target="_blank" rel="noopener">Eten bestellen Amstelveen</a>
+          <a class="btn btnGhost" href="#menu">Bekijk complete menu</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container">
-      Bronnen: Tripadvisor, officiële beoordelingspagina Telepizza Amstelveen en Visit Amstelveen. Voeg jouw logo toe als <strong>logo.png</strong> in deze map om het direct te tonen.
+  <footer class="footer">
+    <div class="container footerGrid">
+      <div>
+        <h3>Telepizza Amstelveen</h3>
+        <p>Premium pizza Amstelveen, pasta Amstelveen en late night restaurant Amstelveen.</p>
+      </div>
+      <div>
+        <h3>SEO Links</h3>
+        <a href="#pizza">Pizza Amstelveen</a>
+        <a href="#pasta">Pasta Amstelveen</a>
+        <a href="#grill">Grill restaurant Amstelveen</a>
+        <a href="#cocktails">Cocktails in Amstelveen</a>
+      </div>
     </div>
   </footer>
+  <script src="script.js" defer></script>
 </body>
 </html>
